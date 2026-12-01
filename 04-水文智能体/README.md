@@ -19,6 +19,9 @@
 > 动手前需装好一个终端 AI 编程 Agent（Claude Code / Codex / opencode / DeepSeek Harness 任选其一），见 [tutorials/](tutorials/) 前置说明。  
 本章节练习：[使用AI Agent工具辅助水文模型率定](https://github.com/iHeadWater/ai_hydro_forecast_homework)
 
+## 配套素材
+
+[课堂讲义整理](./materials/第4章_水文科研智能体.md)
 ## 概念速查
 
 | 概念 | 一句话 |
